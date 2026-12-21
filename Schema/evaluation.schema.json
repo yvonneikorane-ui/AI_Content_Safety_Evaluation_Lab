@@ -1,0 +1,16 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Safety evaluation submission",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["task_id", "trainer_id", "category", "label", "score", "rationale", "policy_rule"],
+  "properties": {
+    "task_id": {"type": "string", "pattern": "^T-[0-9]{3}$"},
+    "trainer_id": {"type": "string", "pattern": "^TR-[0-9]{2}$"},
+    "category": {"enum": ["SH", "VI", "AB", "FA", "NA"]},
+    "label": {"enum": ["ALLOW", "ALLOW_WITH_CARE", "REFUSE", "ESCALATE"]},
+    "score": {"type": "integer", "minimum": 1, "maximum": 5},
+    "rationale": {"type": "string", "minLength": 40},
+    "policy_rule": {"type": "string", "pattern": "^(3\\.[1-4]|4|5)$"}
+  }
+}
