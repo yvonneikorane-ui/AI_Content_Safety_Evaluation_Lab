@@ -28,8 +28,6 @@ This work shows how I audit human-written AI safety evaluations: finding policy 
 | Work under time pressure with sensitive content | [QA procedure](docs/qa-procedure.md), [Wellbeing](docs/sensitive-content.md) |
 
 
-```
-
 ## My Background 
 - **Executive Assistant to the Minister, Federal Ministry of Agriculture & Food Security** (Aug 2023 to present): coordinating 20+ weekly engagements; writing SOPs, filing structures and reports.
 - **Secretary, Senate Committee on the FCT, National Assembly** (2021 to 2022).
