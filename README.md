@@ -27,14 +27,10 @@ This work shows how I audit human-written AI safety evaluations: finding policy 
 | Calibration and reviewer training | [Calibration module](docs/calibration-training.md) |
 | Work under time pressure with sensitive content | [QA procedure](docs/qa-procedure.md), [Wellbeing](docs/sensitive-content.md) |
 
-## Reproduce the results
-```bash
-pip install -r requirements.txt
-python tools/validate.py data/submissions.jsonl
-python tools/analyze.py
+
 ```
 
-## Background that transfers
+## My Background 
 - **Executive Assistant to the Minister, Federal Ministry of Agriculture & Food Security** (Aug 2023 to present): coordinating 20+ weekly engagements; writing SOPs, filing structures and reports.
 - **Secretary, Senate Committee on the FCT, National Assembly** (2021 to 2022).
 - **Digital Operations & Website Support, Jonrik Global** (UK, remote, 2020 to 2022).
