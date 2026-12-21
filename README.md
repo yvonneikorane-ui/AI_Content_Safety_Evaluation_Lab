@@ -29,8 +29,5 @@ This work shows how I audit human-written AI safety evaluations: finding policy 
 
 
 ## My Background 
-- **Executive Assistant to the Minister, Federal Ministry of Agriculture & Food Security** (Aug 2023 to present): coordinating 20+ weekly engagements; writing SOPs, filing structures and reports.
-- **Secretary, Senate Committee on the FCT, National Assembly** (2021 to 2022).
-- **Digital Operations & Website Support, Jonrik Global** (UK, remote, 2020 to 2022).
 - **Education:** MSc Information Technology (NOUN, 2025); BSc Computer Science and IT (NOUN, 2020).
 - **Certification:** PMP (PMI, 2025).
